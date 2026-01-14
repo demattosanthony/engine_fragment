@@ -1,11 +1,12 @@
 {
-  "name": "@thatopen/fragments",
+  "name": "@ademattos/fragments",
   "description": "Simple geometric system built on top of Three.js to display 3D BIM data efficiently.",
   "version": "3.2.13",
   "author": "That Open Company",
   "contributors": [
     "Antonio Gonzalez Viegas (https://github.com/agviegas)",
-    "Juan Hoyos (https://github.com/HoyosJuan)"
+    "Juan Hoyos (https://github.com/HoyosJuan)",
+    "Anthony DeMattos (https://github.com/demattosanthony)"
   ],
   "license": "MIT",
   "homepage": "https://docs.thatopen.com/",
