@@ -1,4 +1,4 @@
-import * as WEBIFC from "web-ifc";
+import * as WEBIFC from "@ademattos/web-ifc";
 
 export const ifcRelationsMap = new Map<
   number,

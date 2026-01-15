@@ -69,10 +69,10 @@
     "ts-node": "^10.0.0",
     "tsx": "^4.19.2",
     "typescript": "5.4.2",
-    "web-ifc": "0.0.73"
+    "@ademattos/web-ifc": "0.0.75"
   },
   "peerDependencies": {
     "three": ">=0.175",
-    "web-ifc": ">=0.0.72"
+    "@ademattos/web-ifc": ">=0.0.75"
   }
 }

@@ -1,6 +1,6 @@
 import * as THREE from "three";
-import { ProfileSection } from "web-ifc";
-import * as WEBIFC from "web-ifc";
+import { ProfileSection } from "@ademattos/web-ifc";
+import * as WEBIFC from "@ademattos/web-ifc";
 
 export enum ProfileType {
   "H" = 0,

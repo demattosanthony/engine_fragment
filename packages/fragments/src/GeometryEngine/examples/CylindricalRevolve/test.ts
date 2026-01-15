@@ -4,7 +4,7 @@
 import * as OBC from "@thatopen/components";
 import Stats from "stats.js";
 import * as THREE from "three";
-import * as WEBIFC from "web-ifc";
+import * as WEBIFC from "@ademattos/web-ifc";
 import * as BUI from "@thatopen/ui";
 import { GeometryEngine } from "../../index";
 import { CylindricalRevolveData } from "../../src/cylindrical-revolve";

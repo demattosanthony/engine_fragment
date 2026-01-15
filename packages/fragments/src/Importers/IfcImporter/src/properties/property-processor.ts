@@ -1,4 +1,4 @@
-import * as WEBIFC from "web-ifc";
+import * as WEBIFC from "@ademattos/web-ifc";
 import { Builder } from "flatbuffers";
 import * as TFB from "../../../../Schema";
 import { RawEntityAttrs } from "./types";

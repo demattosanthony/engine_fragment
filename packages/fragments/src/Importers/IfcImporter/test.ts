@@ -1,4 +1,4 @@
-// import * as WEBIFC from "web-ifc"
+// import * as WEBIFC from "@ademattos/web-ifc"
 import * as FB from "flatbuffers";
 import pako from "pako";
 import * as OBC from "@thatopen/components";

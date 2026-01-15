@@ -1,7 +1,7 @@
 import * as fb from "flatbuffers";
 import { MathUtils } from "three";
 import pako from "pako";
-import * as WEBIFC from "web-ifc";
+import * as WEBIFC from "@ademattos/web-ifc";
 import * as TFB from "../../Schema";
 import {
   IfcPropertyProcessor,

@@ -11,7 +11,7 @@ import * as OBC from "@thatopen/components";
 import * as OBF from "@thatopen/components-front";
 import * as THREE from "three";
 import * as BUI from "@thatopen/ui";
-import * as WEBIFC from "web-ifc";
+import * as WEBIFC from "@ademattos/web-ifc";
 import Stats from "stats.js";
 import { RGBELoader } from "three/examples/jsm/loaders/RGBELoader.js";
 // You have to import * as FRAGS from "@thatopen/fragments"

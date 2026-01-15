@@ -10,7 +10,7 @@
 import * as OBC from "@thatopen/components";
 import * as THREE from "three";
 import * as BUI from "@thatopen/ui";
-import * as WEBIFC from "web-ifc";
+import * as WEBIFC from "@ademattos/web-ifc";
 import * as FRAGS from "../../../index";
 
 /* MD

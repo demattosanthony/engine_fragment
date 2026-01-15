@@ -1,6 +1,6 @@
 import * as FB from "flatbuffers";
 import * as THREE from "three";
-import * as WEBIFC from "web-ifc";
+import * as WEBIFC from "@ademattos/web-ifc";
 import * as TFB from "../../../../Schema";
 import {
   GeometryData,
